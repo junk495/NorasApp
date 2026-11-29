@@ -128,11 +128,11 @@ export function LearnSession({ profile, box, includeNotDue = false, onExit }: Pr
 
       <div className="card prompt-card">
         <span className="badge box-badge">Box {word.box}</span>
-        <span className="flashcard__label">
+        <span className={`flashcard__label${isIrregular ? ' flashcard__label--verb' : ''}`}>
           {isIrregular
             ? needsParticiple
-              ? 'Past simple & past participle'
-              : 'Past simple'
+              ? 'Form the past simple & past participle'
+              : 'Form the past simple'
             : isBlankPhrase
               ? 'Fill in the blank'
               : word.kind === 'phrase'

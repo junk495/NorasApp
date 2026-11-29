@@ -570,10 +570,23 @@ h3 {
 }
 
 .flashcard__label {
-  color: var(--muted);
-  font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.08em;
+  background: #312e81;
+  color: #c7d2fe;
+  border: 1px solid #4f46e5;
+}
+
+.flashcard__label--verb {
+  background: #78350f;
+  color: #fde68a;
+  border-color: #b45309;
 }
 
 .flashcard__word {
