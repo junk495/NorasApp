@@ -57,7 +57,8 @@ function expandParentheses(value: string): string[] {
 /**
  * Returns true when the typed answer matches the stored answer.
  * The stored answer may contain several alternatives separated by `,`, `;`, `/` or `|`,
- * and parenthetical parts (`(...)`) are treated as optional.
+ * parenthetical parts (`(...)`) are treated as optional, and a trailing "to"
+ * (e.g. "was allowed to") is also accepted without it.
  */
 export function answersMatch(typed: string, correct: string): boolean {
   const typedNorm = normalizeAnswer(typed)
@@ -66,6 +67,10 @@ export function answersMatch(typed: string, correct: string): boolean {
   const alternatives = correct
     .split(/[,;/|]/)
     .flatMap((a) => expandParentheses(a))
+    .flatMap((a) => {
+      const withoutTo = a.replace(/\s+to$/i, '')
+      return withoutTo === a ? [a] : [a, withoutTo]
+    })
     .map((a) => normalizeAnswer(a))
     .filter(Boolean)
 
