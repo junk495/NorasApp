@@ -7,6 +7,7 @@ import { LoadState } from './LoadState'
 import { VocabForm } from './VocabForm'
 import { addCardsToProfile, buildBackup, downloadTextFile } from '../lib/export'
 import { COMMON_IRREGULAR_VERBS } from '../data/irregularVerbs'
+import { syncRepoVocabulary } from '../lib/repoVocab'
 
 interface Props {
   profile: Profile
@@ -22,6 +23,8 @@ export function VocabManager({ profile }: Props) {
   const [showImport, setShowImport] = useState(false)
   const [creating, setCreating] = useState<CardKind | null>(null)
   const [editing, setEditing] = useState<Vocabulary | null>(null)
+  const [syncing, setSyncing] = useState(false)
+  const [syncMsg, setSyncMsg] = useState<{ kind: 'ok' | 'warn' | 'error'; text: string } | null>(null)
 
   const allTags = useMemo(() => {
     const set = new Set<string>()
@@ -93,6 +96,26 @@ export function VocabManager({ profile }: Props) {
     window.alert(`Removed ${removed} duplicate ${removedLabel}.`)
   }
 
+  async function syncVocabulary() {
+    setSyncing(true)
+    setSyncMsg(null)
+    const result = await syncRepoVocabulary(profile.name, profileId)
+    setSyncing(false)
+    if (result.status === 'ok') {
+      setSyncMsg({
+        kind: 'ok',
+        text:
+          result.skipped > 0
+            ? `Added ${result.added} · skipped ${result.skipped} duplicate${result.skipped === 1 ? '' : 's'}.`
+            : `Added ${result.added}.`,
+      })
+    } else if (result.status === 'no-match') {
+      setSyncMsg({ kind: 'warn', text: `No vocabulary for this profile (file is for "${result.expectedUser}").` })
+    } else {
+      setSyncMsg({ kind: 'error', text: `Could not load vocabulary: ${result.message}` })
+    }
+  }
+
   if (!words) {
     return <LoadState />
   }
@@ -150,6 +173,9 @@ export function VocabManager({ profile }: Props) {
         <button type="button" className="btn" onClick={addCommonVerbs}>
           Add common verbs
         </button>
+        <button type="button" className="btn" onClick={syncVocabulary} disabled={syncing}>
+          {syncing ? 'Syncing…' : 'Sync vocabulary'}
+        </button>
         <button type="button" className="btn" onClick={() => setShowImport(true)}>
           Import (JSON)
         </button>
@@ -160,6 +186,12 @@ export function VocabManager({ profile }: Props) {
           Remove duplicates
         </button>
       </div>
+
+      {syncMsg && (
+        <p className={syncMsg.kind === 'ok' ? 'success' : syncMsg.kind === 'error' ? 'import-error' : 'muted'}>
+          {syncMsg.text}
+        </p>
+      )}
 
       {words.length === 0 ? (
         <div className="card empty">

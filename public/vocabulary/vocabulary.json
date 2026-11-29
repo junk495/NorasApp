@@ -1,0 +1,1517 @@
+{
+  "user": "Nora",
+  "cards": [
+    {
+      "english": "be",
+      "german": "sein",
+      "pastSimple": "was/were",
+      "pastParticiple": "been"
+    },
+    {
+      "english": "become",
+      "german": "werden",
+      "pastSimple": "became",
+      "pastParticiple": "become"
+    },
+    {
+      "english": "begin",
+      "german": "beginnen",
+      "pastSimple": "began",
+      "pastParticiple": "begun"
+    },
+    {
+      "english": "break",
+      "german": "brechen",
+      "pastSimple": "broke",
+      "pastParticiple": "broken"
+    },
+    {
+      "english": "bring",
+      "german": "bringen",
+      "pastSimple": "brought",
+      "pastParticiple": "brought"
+    },
+    {
+      "english": "build",
+      "german": "bauen",
+      "pastSimple": "built",
+      "pastParticiple": "built"
+    },
+    {
+      "english": "buy",
+      "german": "kaufen",
+      "pastSimple": "bought",
+      "pastParticiple": "bought"
+    },
+    {
+      "english": "catch",
+      "german": "fangen",
+      "pastSimple": "caught",
+      "pastParticiple": "caught"
+    },
+    {
+      "english": "choose",
+      "german": "wählen",
+      "pastSimple": "chose",
+      "pastParticiple": "chosen"
+    },
+    {
+      "english": "come",
+      "german": "kommen",
+      "pastSimple": "came",
+      "pastParticiple": "come"
+    },
+    {
+      "english": "cost",
+      "german": "kosten",
+      "pastSimple": "cost",
+      "pastParticiple": "cost"
+    },
+    {
+      "english": "cut",
+      "german": "schneiden",
+      "pastSimple": "cut",
+      "pastParticiple": "cut"
+    },
+    {
+      "english": "do",
+      "german": "tun",
+      "pastSimple": "did",
+      "pastParticiple": "done"
+    },
+    {
+      "english": "draw",
+      "german": "zeichnen",
+      "pastSimple": "drew",
+      "pastParticiple": "drawn"
+    },
+    {
+      "english": "drink",
+      "german": "trinken",
+      "pastSimple": "drank",
+      "pastParticiple": "drunk"
+    },
+    {
+      "english": "drive",
+      "german": "fahren",
+      "pastSimple": "drove",
+      "pastParticiple": "driven"
+    },
+    {
+      "english": "eat",
+      "german": "essen",
+      "pastSimple": "ate",
+      "pastParticiple": "eaten"
+    },
+    {
+      "english": "fall",
+      "german": "fallen",
+      "pastSimple": "fell",
+      "pastParticiple": "fallen"
+    },
+    {
+      "english": "feel",
+      "german": "fühlen",
+      "pastSimple": "felt",
+      "pastParticiple": "felt"
+    },
+    {
+      "english": "find",
+      "german": "finden",
+      "pastSimple": "found",
+      "pastParticiple": "found"
+    },
+    {
+      "english": "fly",
+      "german": "fliegen",
+      "pastSimple": "flew",
+      "pastParticiple": "flown"
+    },
+    {
+      "english": "forget",
+      "german": "vergessen",
+      "pastSimple": "forgot",
+      "pastParticiple": "forgotten"
+    },
+    {
+      "english": "get",
+      "german": "bekommen",
+      "pastSimple": "got",
+      "pastParticiple": "got"
+    },
+    {
+      "english": "give",
+      "german": "geben",
+      "pastSimple": "gave",
+      "pastParticiple": "given"
+    },
+    {
+      "english": "go",
+      "german": "gehen",
+      "pastSimple": "went",
+      "pastParticiple": "gone"
+    },
+    {
+      "english": "grow",
+      "german": "wachsen",
+      "pastSimple": "grew",
+      "pastParticiple": "grown"
+    },
+    {
+      "english": "have",
+      "german": "haben",
+      "pastSimple": "had",
+      "pastParticiple": "had"
+    },
+    {
+      "english": "hear",
+      "german": "hören",
+      "pastSimple": "heard",
+      "pastParticiple": "heard"
+    },
+    {
+      "english": "hide",
+      "german": "verstecken",
+      "pastSimple": "hid",
+      "pastParticiple": "hidden"
+    },
+    {
+      "english": "hit",
+      "german": "schlagen",
+      "pastSimple": "hit",
+      "pastParticiple": "hit"
+    },
+    {
+      "english": "hold",
+      "german": "halten",
+      "pastSimple": "held",
+      "pastParticiple": "held"
+    },
+    {
+      "english": "hurt",
+      "german": "verletzen",
+      "pastSimple": "hurt",
+      "pastParticiple": "hurt"
+    },
+    {
+      "english": "keep",
+      "german": "behalten",
+      "pastSimple": "kept",
+      "pastParticiple": "kept"
+    },
+    {
+      "english": "know",
+      "german": "wissen",
+      "pastSimple": "knew",
+      "pastParticiple": "known"
+    },
+    {
+      "english": "leave",
+      "german": "verlassen",
+      "pastSimple": "left",
+      "pastParticiple": "left"
+    },
+    {
+      "english": "lend",
+      "german": "verleihen",
+      "pastSimple": "lent",
+      "pastParticiple": "lent"
+    },
+    {
+      "english": "let",
+      "german": "lassen",
+      "pastSimple": "let",
+      "pastParticiple": "let"
+    },
+    {
+      "english": "lose",
+      "german": "verlieren",
+      "pastSimple": "lost",
+      "pastParticiple": "lost"
+    },
+    {
+      "english": "make",
+      "german": "machen",
+      "pastSimple": "made",
+      "pastParticiple": "made"
+    },
+    {
+      "english": "mean",
+      "german": "bedeuten",
+      "pastSimple": "meant",
+      "pastParticiple": "meant"
+    },
+    {
+      "english": "meet",
+      "german": "treffen",
+      "pastSimple": "met",
+      "pastParticiple": "met"
+    },
+    {
+      "english": "pay",
+      "german": "bezahlen",
+      "pastSimple": "paid",
+      "pastParticiple": "paid"
+    },
+    {
+      "english": "put",
+      "german": "legen",
+      "pastSimple": "put",
+      "pastParticiple": "put"
+    },
+    {
+      "english": "read",
+      "german": "lesen",
+      "pastSimple": "read",
+      "pastParticiple": "read"
+    },
+    {
+      "english": "ride",
+      "german": "reiten",
+      "pastSimple": "rode",
+      "pastParticiple": "ridden"
+    },
+    {
+      "english": "ring",
+      "german": "klingeln",
+      "pastSimple": "rang",
+      "pastParticiple": "rung"
+    },
+    {
+      "english": "run",
+      "german": "rennen",
+      "pastSimple": "ran",
+      "pastParticiple": "run"
+    },
+    {
+      "english": "say",
+      "german": "sagen",
+      "pastSimple": "said",
+      "pastParticiple": "said"
+    },
+    {
+      "english": "see",
+      "german": "sehen",
+      "pastSimple": "saw",
+      "pastParticiple": "seen"
+    },
+    {
+      "english": "sell",
+      "german": "verkaufen",
+      "pastSimple": "sold",
+      "pastParticiple": "sold"
+    },
+    {
+      "english": "send",
+      "german": "senden",
+      "pastSimple": "sent",
+      "pastParticiple": "sent"
+    },
+    {
+      "english": "show",
+      "german": "zeigen",
+      "pastSimple": "showed",
+      "pastParticiple": "shown"
+    },
+    {
+      "english": "sing",
+      "german": "singen",
+      "pastSimple": "sang",
+      "pastParticiple": "sung"
+    },
+    {
+      "english": "sit",
+      "german": "sitzen",
+      "pastSimple": "sat",
+      "pastParticiple": "sat"
+    },
+    {
+      "english": "sleep",
+      "german": "schlafen",
+      "pastSimple": "slept",
+      "pastParticiple": "slept"
+    },
+    {
+      "english": "speak",
+      "german": "sprechen",
+      "pastSimple": "spoke",
+      "pastParticiple": "spoken"
+    },
+    {
+      "english": "spend",
+      "german": "ausgeben",
+      "pastSimple": "spent",
+      "pastParticiple": "spent"
+    },
+    {
+      "english": "stand",
+      "german": "stehen",
+      "pastSimple": "stood",
+      "pastParticiple": "stood"
+    },
+    {
+      "english": "steal",
+      "german": "stehlen",
+      "pastSimple": "stole",
+      "pastParticiple": "stolen"
+    },
+    {
+      "english": "swim",
+      "german": "schwimmen",
+      "pastSimple": "swam",
+      "pastParticiple": "swum"
+    },
+    {
+      "english": "take",
+      "german": "nehmen",
+      "pastSimple": "took",
+      "pastParticiple": "taken"
+    },
+    {
+      "english": "teach",
+      "german": "unterrichten",
+      "pastSimple": "taught",
+      "pastParticiple": "taught"
+    },
+    {
+      "english": "tell",
+      "german": "erzählen",
+      "pastSimple": "told",
+      "pastParticiple": "told"
+    },
+    {
+      "english": "think",
+      "german": "denken",
+      "pastSimple": "thought",
+      "pastParticiple": "thought"
+    },
+    {
+      "english": "throw",
+      "german": "werfen",
+      "pastSimple": "threw",
+      "pastParticiple": "thrown"
+    },
+    {
+      "english": "understand",
+      "german": "verstehen",
+      "pastSimple": "understood",
+      "pastParticiple": "understood"
+    },
+    {
+      "english": "wake",
+      "german": "aufwachen",
+      "pastSimple": "woke",
+      "pastParticiple": "woken"
+    },
+    {
+      "english": "wear",
+      "german": "tragen",
+      "pastSimple": "wore",
+      "pastParticiple": "worn"
+    },
+    {
+      "english": "win",
+      "german": "gewinnen",
+      "pastSimple": "won",
+      "pastParticiple": "won"
+    },
+    {
+      "english": "write",
+      "german": "schreiben",
+      "pastSimple": "wrote",
+      "pastParticiple": "written"
+    },
+    {
+      "english": "bite",
+      "german": "beißen",
+      "pastSimple": "bit",
+      "pastParticiple": "bitten"
+    },
+    {
+      "english": "blow",
+      "german": "blasen",
+      "pastSimple": "blew",
+      "pastParticiple": "blown"
+    },
+    {
+      "english": "burn",
+      "german": "brennen",
+      "pastSimple": "burnt",
+      "pastParticiple": "burnt"
+    },
+    {
+      "english": "can (Modal)",
+      "german": "können",
+      "pastSimple": "could",
+      "pastParticiple": "-"
+    },
+    {
+      "english": "dig",
+      "german": "graben",
+      "pastSimple": "dug",
+      "pastParticiple": "dug"
+    },
+    {
+      "english": "dream",
+      "german": "träumen",
+      "pastSimple": "dreamt",
+      "pastParticiple": "dreamt"
+    },
+    {
+      "english": "feed",
+      "german": "füttern",
+      "pastSimple": "fed",
+      "pastParticiple": "fed"
+    },
+    {
+      "english": "fight",
+      "german": "kämpfen",
+      "pastSimple": "fought",
+      "pastParticiple": "fought"
+    },
+    {
+      "english": "light",
+      "german": "anzünden",
+      "pastSimple": "lit",
+      "pastParticiple": "lit"
+    },
+    {
+      "english": "may (Modal)",
+      "german": "dürfen",
+      "pastSimple": "was allowed to",
+      "pastParticiple": "been allowed to"
+    },
+    {
+      "english": "must (Modal)",
+      "german": "müssen",
+      "pastSimple": "had to",
+      "pastParticiple": "had to"
+    },
+    {
+      "english": "shake",
+      "german": "schütteln",
+      "pastSimple": "shook",
+      "pastParticiple": "shaken"
+    },
+    {
+      "english": "shine",
+      "german": "scheinen",
+      "pastSimple": "shone",
+      "pastParticiple": "shone"
+    },
+    {
+      "english": "shoot",
+      "german": "schießen",
+      "pastSimple": "shot",
+      "pastParticiple": "shot"
+    },
+    {
+      "english": "shut",
+      "german": "schließen",
+      "pastSimple": "shut",
+      "pastParticiple": "shut"
+    },
+    {
+      "english": "spill",
+      "german": "verschütten",
+      "pastSimple": "spilt",
+      "pastParticiple": "spilt"
+    },
+    {
+      "english": "tear",
+      "german": "zerreißen",
+      "pastSimple": "tore",
+      "pastParticiple": "torn"
+    },
+    {
+      "english": "weep",
+      "german": "weinen",
+      "pastSimple": "wept",
+      "pastParticiple": "wept"
+    },
+    {
+      "english": "biology",
+      "german": "Biologie",
+      "example": "Biology is my favourite subject.",
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "english": "chemistry",
+      "german": "Chemie",
+      "example": "We do experiments in chemistry.",
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "english": "physics",
+      "german": "Physik",
+      "example": "Physics is very interesting.",
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "english": "tourist attraction",
+      "german": "Touristenattraktion",
+      "example": "The London Eye is a big tourist attraction.",
+      "tags": [
+        "city"
+      ]
+    },
+    {
+      "english": "It's not for the fainthearted",
+      "german": "Es ist nichts für schwache Nerven",
+      "example": "This roller coaster is not for the fainthearted.",
+      "tags": [
+        "phrases"
+      ]
+    },
+    {
+      "english": "shadow",
+      "german": "Schatten",
+      "example": "The tree casts a long shadow.",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "english": "a local guide",
+      "german": "ein einheimischer Führer",
+      "example": "A local guide showed us the city.",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "english": "homework",
+      "german": "Hausaufgabe",
+      "example": "I have to do my math homework.",
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "english": "glad",
+      "german": "froh",
+      "example": "I am glad that you are here.",
+      "tags": [
+        "emotions"
+      ]
+    },
+    {
+      "english": "idea",
+      "german": "Idee",
+      "example": "That is a great idea!",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "english": "kilometre",
+      "german": "Kilometer",
+      "example": "We walked one kilometre.",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "english": "to stay at home",
+      "german": "zu Hause bleiben",
+      "example": "I am sick, I have to stay at home.",
+      "tags": [
+        "free time"
+      ]
+    },
+    {
+      "english": "to go for a walk",
+      "german": "spazieren gehen",
+      "example": "We go for a walk in the park.",
+      "tags": [
+        "free time"
+      ]
+    },
+    {
+      "english": "to prepare",
+      "german": "vorbereiten",
+      "example": "I have to prepare for the test.",
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "english": "to put on",
+      "german": "anziehen",
+      "example": "Put on your jacket, it is cold.",
+      "tags": [
+        "daily routine"
+      ]
+    },
+    {
+      "english": "supper",
+      "german": "Abendessen",
+      "example": "We have soup for supper.",
+      "tags": [
+        "daily routine"
+      ]
+    },
+    {
+      "english": "daily",
+      "german": "täglich",
+      "example": "I read my emails daily.",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "english": "calendar",
+      "german": "Kalender",
+      "example": "I write my appointments in a calendar.",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "english": "scary",
+      "german": "unheimlich",
+      "example": "The movie was very scary.",
+      "tags": [
+        "emotions"
+      ]
+    },
+    {
+      "english": "spring",
+      "german": "Frühling",
+      "example": "The flowers bloom in spring.",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "english": "area",
+      "german": "Region",
+      "example": "This is a very nice area.",
+      "tags": [
+        "city"
+      ]
+    },
+    {
+      "english": "colourful",
+      "german": "bunt",
+      "example": "The butterfly is very colourful.",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "english": "to crawl",
+      "german": "kriechen",
+      "example": "The baby can crawl.",
+      "tags": [
+        "actions"
+      ]
+    },
+    {
+      "english": "to take a rest",
+      "german": "sich ausruhen",
+      "example": "I am tired, I need to take a rest.",
+      "tags": [
+        "daily routine"
+      ]
+    },
+    {
+      "english": "subject",
+      "german": "Fach",
+      "example": "My favourite subject is English.",
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "english": "break",
+      "german": "Pause",
+      "example": "Let's eat a sandwich in the break.",
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "english": "timetable",
+      "german": "Stundenplan",
+      "example": "Look at the timetable for tomorrow.",
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "english": "bicycle lane",
+      "german": "Radweg",
+      "example": "Please ride your bike on the bicycle lane.",
+      "tags": [
+        "city"
+      ]
+    },
+    {
+      "english": "noisy",
+      "german": "laut",
+      "example": "The children are very noisy.",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "english": "rubbish",
+      "german": "Müll",
+      "example": "Throw the empty bottle in the rubbish.",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "english": "to go by plane",
+      "german": "fliegen",
+      "example": "We go to London by plane.",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "english": "to go by bus",
+      "german": "mit dem Bus fahren",
+      "example": "I go to school by bus.",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "english": "to go by train",
+      "german": "mit dem Zug fahren",
+      "example": "I love to go by train.",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "english": "exhibition",
+      "german": "Ausstellung",
+      "example": "We saw pictures at the art exhibition.",
+      "tags": [
+        "city"
+      ]
+    },
+    {
+      "english": "artist",
+      "german": "Künstler",
+      "example": "Picasso was a famous artist.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "english": "admission",
+      "german": "Eintritt",
+      "example": "The admission for the museum is 5 euros.",
+      "tags": [
+        "city"
+      ]
+    },
+    {
+      "english": "I'm embarrassed",
+      "german": "Es ist mir peinlich",
+      "example": "I forgot his name, I'm embarrassed.",
+      "tags": [
+        "emotions"
+      ]
+    },
+    {
+      "english": "awesome",
+      "german": "großartig",
+      "example": "The concert was awesome!",
+      "tags": [
+        "emotions"
+      ]
+    },
+    {
+      "english": "awful",
+      "german": "furchtbar",
+      "example": "The weather is awful today.",
+      "tags": [
+        "emotions"
+      ]
+    },
+    {
+      "english": "confused",
+      "german": "verwirrt",
+      "example": "I am confused, I don't understand it.",
+      "tags": [
+        "emotions"
+      ]
+    },
+    {
+      "english": "upset",
+      "german": "verärgert",
+      "example": "She is upset because she lost her phone.",
+      "tags": [
+        "emotions"
+      ]
+    },
+    {
+      "english": "to add",
+      "german": "hinzufügen",
+      "example": "Please add some milk to my tea.",
+      "tags": [
+        "actions"
+      ]
+    },
+    {
+      "english": "to fail",
+      "german": "scheitern",
+      "example": "I don't want to fail the test.",
+      "tags": [
+        "actions"
+      ]
+    },
+    {
+      "english": "to promise",
+      "german": "versprechen",
+      "example": "I promise I will help you.",
+      "tags": [
+        "actions"
+      ]
+    },
+    {
+      "english": "to knock on the door",
+      "german": "an die Tür klopfen",
+      "example": "Listen, someone is knocking on the door.",
+      "tags": [
+        "actions"
+      ]
+    },
+    {
+      "english": "trick or treat",
+      "german": "Süßes oder Saures",
+      "example": "We knock on people's doors and say \"Trick or treat!\".",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "string",
+      "german": "Faden",
+      "example": "I need a string to tie the box.",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "english": "the peel",
+      "german": "die Schale",
+      "example": "Throw the banana peel in the bin.",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "english": "haunted house",
+      "german": "Geisterhaus",
+      "example": "We explored an old haunted house.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "a body",
+      "german": "ein Körper",
+      "example": "Sports are good for your body.",
+      "tags": [
+        "biology"
+      ]
+    },
+    {
+      "english": "a corpse",
+      "german": "eine Leiche",
+      "example": "The police found a corpse.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "a coffin",
+      "german": "ein Sarg",
+      "example": "The vampire sleeps in a coffin.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "priest",
+      "german": "Priester",
+      "example": "The priest spoke at the church.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "english": "to frighten",
+      "german": "erschrecken, Angst einjagen",
+      "example": "The loud noise will frighten the cat.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "hero",
+      "german": "Held",
+      "example": "Superman is my favourite hero.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "english": "should",
+      "german": "sollte",
+      "example": "You should go to bed early.",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "english": "shouldn't",
+      "german": "sollte nicht",
+      "example": "You shouldn't eat too much sugar.",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "english": "graveyard",
+      "german": "Friedhof",
+      "example": "The house is next to the graveyard.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "mystery",
+      "german": "Geheimnis",
+      "example": "It is a mystery who stole the cookie.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "mysterious",
+      "german": "geheimnisvoll",
+      "example": "He got a mysterious letter.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "science",
+      "german": "Naturwissenschaft",
+      "example": "We learn about nature in science.",
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "english": "Let me go!",
+      "german": "Lass mich los!",
+      "example": "Stop holding my arm, let me go!",
+      "tags": [
+        "phrases"
+      ]
+    },
+    {
+      "english": "Leave me alone!",
+      "german": "Lass mich in Ruhe!",
+      "example": "I am angry, please leave me alone!",
+      "tags": [
+        "phrases"
+      ]
+    },
+    {
+      "english": "to get dressed",
+      "german": "sich anziehen",
+      "example": "I get dressed in the morning.",
+      "tags": [
+        "daily routine"
+      ]
+    },
+    {
+      "english": "lesson",
+      "german": "Unterrichtsstunde",
+      "example": "The English lesson starts at 8 am.",
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "english": "joke",
+      "german": "Witz",
+      "example": "He told a very funny joke.",
+      "tags": [
+        "free time"
+      ]
+    },
+    {
+      "english": "to book",
+      "german": "buchen",
+      "example": "We need to book a hotel room.",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "english": "popular",
+      "german": "beliebt",
+      "example": "Football is a popular sport.",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "english": "to visit",
+      "german": "besuchen",
+      "example": "I will visit my grandma on Sunday.",
+      "tags": [
+        "free time"
+      ]
+    },
+    {
+      "english": "along",
+      "german": "entlang",
+      "example": "We walk along the river.",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "english": "king",
+      "german": "König",
+      "example": "The king lives in a castle.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "english": "to go by car",
+      "german": "mit dem Auto fahren",
+      "example": "We go to Italy by car.",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "english": "confusing",
+      "german": "verwirrend",
+      "example": "This math problem is confusing.",
+      "tags": [
+        "emotions"
+      ]
+    },
+    {
+      "english": "excited",
+      "german": "aufgeregt",
+      "example": "I am excited for my birthday.",
+      "tags": [
+        "emotions"
+      ]
+    },
+    {
+      "english": "plate",
+      "german": "Teller",
+      "example": "Put the sandwich on a plate.",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "english": "secret",
+      "german": "geheim",
+      "example": "Don't tell anyone, it's a secret.",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "english": "to dress up as",
+      "german": "sich verkleiden als",
+      "example": "I want to dress up as a ghost.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "letterbox",
+      "german": "Postkasten",
+      "example": "There is a letter in the letterbox.",
+      "tags": [
+        "city"
+      ]
+    },
+    {
+      "english": "a funeral",
+      "german": "ein Begräbnis",
+      "example": "Everyone was sad at the funeral.",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "english": "heroine",
+      "german": "Heldin",
+      "example": "She is the heroine of the story.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "english": "century",
+      "german": "Jahrhundert",
+      "example": "She was dressed like a girl from the 19th century.",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "english": "to travel",
+      "german": "reisen",
+      "example": "I love to travel to other countries.",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "english": "as soon as",
+      "german": "sobald",
+      "example": "I will call you as soon as I arrive.",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "english": "queen",
+      "german": "Königin",
+      "example": "The queen wears a crown.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "english": "embarrassing",
+      "german": "peinlich",
+      "example": "It was an embarrassing situation.",
+      "tags": [
+        "emotions"
+      ]
+    },
+    {
+      "english": "boring",
+      "german": "langweilig",
+      "example": "The book is very boring.",
+      "tags": [
+        "emotions"
+      ]
+    },
+    {
+      "english": "difficult",
+      "german": "schwierig",
+      "example": "The test was very difficult.",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "english": "funny",
+      "german": "lustig, witzig",
+      "example": "That joke was really funny.",
+      "tags": [
+        "emotions"
+      ]
+    },
+    {
+      "english": "to peel",
+      "german": "schälen",
+      "example": "Can you peel the apple for me?",
+      "tags": [
+        "actions"
+      ]
+    },
+    {
+      "english": "a cross",
+      "german": "ein Kreuz",
+      "example": "There is a cross on the church.",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "english": "to appear",
+      "german": "erscheinen",
+      "example": "A ghost will appear in the room.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "to disappear",
+      "german": "verschwinden",
+      "example": "The magician made the rabbit disappear.",
+      "tags": [
+        "actions"
+      ]
+    },
+    {
+      "english": "apple bobbing",
+      "german": "Apfeltauchen / Äpfelschnappen",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "ghost",
+      "german": "Geist",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "pumpkin",
+      "german": "Kürbis",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "vampire",
+      "german": "Vampir",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "witch",
+      "german": "Hexe",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "tradition",
+      "german": "Tradition",
+      "example": "What's your favourite Halloween tradition?",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "to fear",
+      "german": "(sich) fürchten (vor)",
+      "example": "We do not fear the zombies.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "to cut off",
+      "german": "abschneiden",
+      "example": "We cut off the top of the pumpkin.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "front window",
+      "german": "Vorderfenster",
+      "example": "We put some vampire stickers on his front window.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "to keep",
+      "german": "(be-)halten",
+      "example": "Let's keep the pumpkin for our Halloween party.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "to be proud (of)",
+      "german": "stolz sein (auf)",
+      "example": "I was very proud.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "stairs",
+      "german": "Treppe",
+      "example": "We walk up the stairs in the dark.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "sticker",
+      "german": "Aufkleber, Sticker",
+      "example": "I put a vampire sticker on his window.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "sweets",
+      "german": "Süßigkeiten",
+      "example": "Children get sweets for Halloween.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "knife",
+      "german": "Messer",
+      "example": "I need a knife to cut vegetables.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "costume",
+      "german": "Kostüm",
+      "example": "Her costume looks great. She looks like a real vampire.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "couldn't",
+      "german": "konnte(n) nicht",
+      "example": "Laura couldn't stop.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "cute",
+      "german": "niedlich, süß",
+      "example": "Look at my cat. Isn't it cute?",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "dress",
+      "german": "Kleid",
+      "example": "The dress is beautiful. You can wear it to the party.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "myself",
+      "german": "mich selbst, mir selbst",
+      "example": "I often talk to myself.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "shall",
+      "german": "sollen; wollen",
+      "example": "Where shall we go?",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "sick",
+      "german": "übel; krank",
+      "example": "I feel a bit sick. I ate too many sweets.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "superheroine",
+      "german": "Superheldin",
+      "example": "She was dressed up as her favourite superheroine.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "wild",
+      "german": "wild",
+      "example": "You shouldn't play many wild games.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "to scare",
+      "german": "Angst machen, erschrecken",
+      "example": "At Halloween, some costumes really scare me.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "cycle helmet",
+      "german": "Fahrradhelm",
+      "example": "You should always wear a cycle helmet.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "guys",
+      "german": "Leute",
+      "example": "Come on, guys. Don't look. Promise.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "to lose",
+      "german": "verlieren",
+      "example": "I don't want to lose my phone.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "picnic",
+      "german": "Picknick",
+      "example": "Let's have a picnic in the park.",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "to be embarrassed",
+      "german": "sich schämen / verlegen sein",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "exciting",
+      "german": "aufregend, spannend",
+      "tags": [
+        "halloween"
+      ]
+    },
+    {
+      "english": "I promise.",
+      "german": "Ich verspreche es.",
+      "tags": [
+        "halloween"
+      ]
+    }
+  ]
+}
