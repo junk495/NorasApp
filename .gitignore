@@ -34,3 +34,6 @@ yarn-error.log*
 backup.json
 backup-cleaned.json
 norasapp-backup-*.json
+
+# Personal documentation & export working folder
+.docs/
